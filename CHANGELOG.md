@@ -6,6 +6,23 @@ This component is part of [ThorsAnvil](https://github.com/Loki-Astari/ThorsAnvil
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [12.0.0]
+
+### Changed
+- Slack `Client` uses the Nisse `ClientHTTP`: the connection to Slack is now persistent and reused between messages
+- Logging macros updated to the RFC-5424 naming convention
+
+### Removed
+- `ThorsSlack/Stream.h` (replaced by `ClientHTTP`)
+
+## [11.1.0] - 2026-07-06
+
+### Breaking Changes
+- `API::Message` merged into `Event::Message`
+
+### Added
+- `Event::Message` supports many more Slack message fields, including files, edits, replies, reactions and bot profile
+
 ## [11.0.0] - 2026-06-24
 
 ### Added
